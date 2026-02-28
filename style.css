@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  color: inherit;
+}
+
+body {
+  background: #ff7700;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 119, 0, 1) 0%,
+    rgba(255, 119, 0, 1) 35%,
+    rgba(255, 234, 0, 1) 100%
+  );
+  margin-top: 150px;
+}
+
+.box {
+  border: 2px solid white;
+  width: 1200px;
+  margin: auto;
+  height: 700px;
+  border-radius: 50px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+  color: white;
+  margin-top: 30px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  border-bottom: 2px solid white;
+  padding-bottom: 40px;
+}
+
+.btn {
+  width: 200px;
+  height: 45px;
+  background: none;
+  border: white solid 2px;
+  color: white;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  border: none;
+  background: white;
+  color: rgb(255, 115, 0);
+  margin-top: -10px;
+}
+
+.filterInput {
+  width: 180px;
+  height: 45px;
+  background: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.filterInput::placeholder {
+  padding: 10px;
+}
+
+.userList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 25px;
+}
+
+.userCard {
+  background: #ffae00;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 174, 0, 1) 0%,
+    rgba(255, 119, 0, 1) 35%,
+    rgba(255, 157, 0, 1) 100%
+  );
+  border: 2px solid white;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  gap: 20px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  border: white 2px solid;
+  box-shadow: 0px 10px 10px rgba(44, 44, 44, 0.137);
+}
+
+.userCard:hover {
+  margin-top: -10px;
+  box-shadow: 0px 10px 10px rgba(44, 44, 44, 0.479);
+}
+
+.name-age-box {
+  display: flex;
+  flex-direction: column;
+}

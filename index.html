@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сортировка пользователей</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h1>Сортировка пользователей</h1>
+      <div class="controls">
+        <button class="btn" onclick="fetchUsers()">
+          Загрузить пользователей
+        </button>
+        <button class="btn" onclick="sortUsers('name')">
+          Сортировать по имени
+        </button>
+        <button class="btn" onclick="sortUsers('age')">
+          Сортировать по возрасту
+        </button>
+
+        <input
+          class="filterInput"
+          type="text"
+          placeholder="Сортировать"
+          id="filterInput"
+        />
+      </div>
+      <div class="userList" id="userList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
